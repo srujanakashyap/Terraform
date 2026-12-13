@@ -1,0 +1,12 @@
+terraform init
+terraform fmt
+terraform validate
+terraform plan
+terraform apply
+docker ps
+open google chrome - http://localhost:8090
+terraform plan
+terraform apply
+terraform state list
+terraform show
+terraform destroy
